@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unknown Caller Blocker</string>
+    <string name="on">Blocking is on</string>
+    <string name="on_detail">Only your contacts can ring this phone. Blocked calls appear in your call history.\n\nPause when you expect a call from a number you have not saved, such as a delivery or a clinic.</string>
+    <string name="pause">Pause</string>
+    <string name="paused">Blocking is paused</string>
+    <string name="paused_detail">Every caller can ring this phone.</string>
+    <string name="resume">Resume</string>
+    <string name="off">Blocking is off</string>
+    <string name="off_detail">This app blocks every call from a number that is not in your contacts, including deliveries, clinics and schools.\n\nAndroid will ask you to choose it as your caller ID and spam app. Your phone app stays the same.</string>
+    <string name="turn_on">Turn on</string>
+    <string name="refused_detail">Choose Unknown Caller Blocker under "Caller ID &amp; spam app" in Settings.</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="unsupported">Not supported</string>
+    <string name="unsupported_detail">This phone does not offer call screening to apps.</string>
+</resources>

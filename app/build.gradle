@@ -1,0 +1,49 @@
+plugins {
+    id 'com.android.application'
+}
+
+// The Google Play upload key lives outside the project so it cannot be committed.
+def uploadKey = new Properties()
+def uploadKeyFile = new File(System.getProperty('user.home'), 'Android/keys/unknown-caller-blocker/upload.properties')
+if (uploadKeyFile.exists()) {
+    uploadKeyFile.withInputStream { uploadKey.load(it) }
+}
+
+android {
+    namespace = 'app.unknowncallerblocker'
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = 'app.unknowncallerblocker' // Permanent after the first Google Play upload.
+        minSdk = 30 // Android 10 can hand contacts to a screening app, which would block them.
+        targetSdk = 36
+        versionCode = 1
+        versionName = '1.0'
+    }
+
+    signingConfigs {
+        if (uploadKeyFile.exists()) {
+            upload {
+                storeFile = new File(uploadKeyFile.parentFile, uploadKey['storeFile'])
+                storePassword = uploadKey['storePassword']
+                keyAlias = uploadKey['keyAlias']
+                keyPassword = uploadKey['storePassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled = true
+            shrinkResources = true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+            signingConfig = uploadKeyFile.exists() ? signingConfigs.upload : signingConfigs.debug
+        }
+    }
+
+    packaging {
+        resources {
+            excludes += 'kotlin/**' // The app has no Kotlin code.
+        }
+    }
+}

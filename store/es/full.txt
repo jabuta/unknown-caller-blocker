@@ -1,0 +1,31 @@
+Esta app bloquea todas las llamadas de números que no están en tus contactos. Las llamadas spam, los robots y las ventas desde números desconocidos dejan de sonar en tu teléfono.
+
+CÓMO FUNCIONA
+• Abre la app y toca Activar.
+• Elige Bloquear desconocidos cuando Android te pida la app de identificación de llamadas y spam.
+• Tus contactos suenan como siempre. Los desconocidos quedan bloqueados.
+
+TU APP DE TELÉFONO SIGUE IGUAL
+Haces y contestas llamadas en la misma app de siempre. Esta app solo decide qué números desconocidos pueden sonar.
+
+CASI NO GASTA BATERÍA
+Nada se ejecuta en segundo plano. Android inicia la app un momento cuando llama un número desconocido.
+
+PRIVADA
+• La app no pide ningún permiso.
+• No puede leer tus contactos, tus mensajes ni tu historial de llamadas.
+• No tiene acceso a internet, así que nada sale de tu teléfono.
+• No tiene anuncios ni cuentas.
+
+REVISA QUIÉN LLAMÓ
+Las llamadas bloqueadas quedan en tu historial sin notificación, para que puedas devolver una llamada importante.
+
+ANTES DE ACTIVARLA
+• Se bloquea todo número sin guardar. Esto incluye domicilios, hospitales, clínicas, colegios y bancos. Guarda los números que necesitas o toca Pausar cuando esperes una llamada.
+• Tu operador puede enviar las llamadas bloqueadas al buzón de voz.
+• Android permite una sola app de identificación de llamadas y spam. El filtro de spam de tu app de teléfono queda desactivado mientras usas esta.
+• Si alguien falsifica un número de tus contactos, la llamada suena.
+• Los números ocultos los manejan Android y tu app de teléfono. La mayoría tiene un ajuste para bloquearlos.
+• Las llamadas de WhatsApp y otras apps de internet no cambian.
+
+Requiere Android 11 o posterior.

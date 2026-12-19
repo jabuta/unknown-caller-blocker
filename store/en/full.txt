@@ -1,0 +1,31 @@
+Unknown Caller Blocker blocks every call from a number that is not in your contacts. Spam calls, robocalls and sales calls from unknown numbers stop ringing your phone.
+
+HOW IT WORKS
+• Open the app and tap Turn on.
+• Choose Unknown Caller Blocker when Android asks for your caller ID and spam app.
+• Your contacts ring as usual. Unknown callers are blocked.
+
+YOUR PHONE APP STAYS THE SAME
+You keep making and answering calls in the phone app you already use. This app only decides which unknown numbers are allowed to ring.
+
+LIGHT ON BATTERY
+Nothing runs in the background. Android starts the app for a moment when an unknown number calls.
+
+PRIVATE
+• The app asks for no permissions.
+• It cannot read your contacts, your messages or your call history.
+• It has no internet access, so nothing leaves your phone.
+• It has no ads and no account.
+
+CHECK WHO CALLED
+Blocked calls stay in your call history without a notification, so you can call back someone you missed.
+
+BEFORE YOU TURN IT ON
+• Every unsaved number is blocked. This includes deliveries, hospitals, clinics, schools and banks. Save the numbers you need, or tap Pause when you expect a call.
+• Your carrier may send blocked callers to voicemail.
+• Android allows one caller ID and spam app at a time. The spam filter of your phone app is off while you use this one.
+• A caller who fakes a number from your contacts will ring.
+• Hidden numbers are handled by Android and your phone app. Most phone apps have a setting to block them.
+• Calls from WhatsApp and other internet apps are not affected.
+
+Requires Android 11 or later.

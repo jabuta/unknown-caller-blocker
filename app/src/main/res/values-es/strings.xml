@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bloquear desconocidos</string>
+    <string name="on">El bloqueo está activado</string>
+    <string name="on_detail">Solo tus contactos pueden llamarte. Las llamadas bloqueadas aparecen en tu historial.\n\nPausa el bloqueo cuando esperes una llamada de un número que no has guardado, como un domicilio o una clínica.</string>
+    <string name="pause">Pausar</string>
+    <string name="paused">El bloqueo está en pausa</string>
+    <string name="paused_detail">Cualquier persona puede llamarte.</string>
+    <string name="resume">Reanudar</string>
+    <string name="off">El bloqueo está desactivado</string>
+    <string name="off_detail">Esta app bloquea todas las llamadas de números que no están en tus contactos, incluidos domicilios, clínicas y colegios.\n\nAndroid te pedirá que la elijas como app de identificación de llamadas y spam. Tu app de teléfono sigue siendo la misma.</string>
+    <string name="turn_on">Activar</string>
+    <string name="refused_detail">Elige Bloquear desconocidos como app de identificación de llamadas y spam en Ajustes.</string>
+    <string name="open_settings">Abrir Ajustes</string>
+    <string name="unsupported">No compatible</string>
+    <string name="unsupported_detail">Este teléfono no permite que las apps filtren llamadas.</string>
+</resources>
