@@ -3,11 +3,13 @@
 An Android app that blocks every call from a number outside your contacts. Your phone app stays the same.
 The app needs Android 11 or later, because Android 10 can pass contacts to a screening app and they would be blocked.
 
-Read the [privacy policy](https://jabuta.github.io/unknown-caller-blocker/).
+[Website](https://jabuta.github.io/unknown-caller-blocker/) | [Sitio en español](https://jabuta.github.io/unknown-caller-blocker/es/) |
+[Download](https://github.com/jabuta/unknown-caller-blocker/releases/latest) |
+[Privacy policy](https://jabuta.github.io/unknown-caller-blocker/privacy/)
 
 ## Install
 
-1. Build the app, then copy `app/build/outputs/apk/release/app-release.apk` to the phone and open it.
+1. Download [the app](https://github.com/jabuta/unknown-caller-blocker/releases/latest/download/unknown-caller-blocker.apk) on the phone and open the file.
 2. Allow the install when Android asks about unknown sources.
 3. Open the app, tap **Turn on**, and choose Unknown Caller Blocker in the Android prompt.
 
@@ -50,3 +52,13 @@ the app does not hold it, and `ScreeningService` relies on that.
 
 The key for Google Play is not in this repository. The build signs the app with your own debug key if it finds no
 upload key. That build works on your phone, but Google Play rejects it.
+
+## License
+
+Copyright (C) 2026 jabuta
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General
+Public License as published by the Free Software Foundation, either version 3 of the License, or (at your
+option) any later version. It comes with no warranty. See [LICENSE](LICENSE) for the full text.
+
+The website uses the Archivo typeface under the [SIL Open Font License](docs/assets/archivo-license.txt).
